@@ -1,7 +1,9 @@
 {
   "name": "Python 3",
   "image": "mcr.microsoft.com/devcontainers/python:3.13",
-  "forwardPorts": [8000],
+  "forwardPorts": [
+    8000
+  ],
   "postCreateCommand": "bash ./.devcontainer/postCreate.sh",
   "customizations": {
     "vscode": {
@@ -10,8 +12,14 @@
         "GitHub.copilot-chat",
         "ms-python.python",
         "ms-python.debugpy",
-        "mongodb.mongodb-vscode"
-      ]
+        "mongodb.mongodb-vscode",
+        "ms-python.pylint",
+        "eamodio.gitlens"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "files.trimTrailingWhitespace": true
+      }
     }
   }
 }
